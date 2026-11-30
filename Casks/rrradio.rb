@@ -1,6 +1,6 @@
 cask "rrradio" do
-  version "1.3"
-  sha256 "137afd591b9de00e226ac60c5cb376273773cad6ac4c09fdb618148dfa9632b9"
+  version "1.4"
+  sha256 "98978fa957d92acaad9b3103e1c50a34c2508e4035a89a08768ce75a4eee90f5"
 
   url "https://github.com/rutgersmit/rrradio.app/releases/download/#{version}/rrradio-#{version}.zip"
   name "rrradio"
